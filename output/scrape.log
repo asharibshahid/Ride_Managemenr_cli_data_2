@@ -1,0 +1,103 @@
+2026-02-25T21:29:26.002Z | cards_found=64 | loaded=64/64 | raw=C:\Users\user\Downloads\cliride-pinetech\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-02-25T21:29:26.091Z | raw=64 | new=0 | enriched=0 | geocode_hits=0 | geocode_new=0 | geocode_failed=0 | osrm_success=0 | osrm_failed=0 | errors=0
+2026-02-25T21:29:26.911Z | pipeline=ok | raw=C:\Users\user\Downloads\cliride-pinetech\Ride_Managemenr_cli\output\raw_cards_latest.json | new=0 | formatted=0 | appended=0 | archived=0 | errors=0
+2026-02-25T21:30:37.338Z | cards_found=64 | loaded=64/64 | raw=C:\Users\user\Downloads\cliride-pinetech\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-02-25T21:30:37.461Z | raw=64 | new=0 | enriched=0 | geocode_hits=0 | geocode_new=0 | geocode_failed=0 | osrm_success=0 | osrm_failed=0 | errors=0
+2026-02-25T21:30:38.509Z | pipeline=ok | raw=C:\Users\user\Downloads\cliride-pinetech\Ride_Managemenr_cli\output\raw_cards_latest.json | new=0 | formatted=0 | appended=0 | archived=0 | errors=0
+2026-02-25T21:35:05.531Z | cards_found=64 | loaded=64/64 | raw=C:\Users\user\Downloads\cliride-pinetech\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-02-25T21:36:06.844Z | raw=64 | new=64 | enriched=64 | geocode_hits=105 | geocode_new=0 | geocode_failed=21 | osrm_success=43 | osrm_failed=0 | errors=0
+2026-02-25T21:40:00.443Z | format_rows=54 | openai_calls=7 | errors=0 | output=formatted_rows_latest.json
+2026-02-25T21:40:02.356Z | pipeline=ok | raw=raw_cards_latest.json | new=64 | formatted=54 | appended=54 | archived=0 | errors=0
+2026-03-02T09:34:41.799Z | cards_found=0 | loaded=n/a | raw=none | errors=browserType.launch: Executable doesn't exist at C:\Users\Online Laptop\AppData\Local\ms-playwright\chromium_headless_shell-1208\chrome-headless-shell-win64\chrome-headless-shell.exe
+╔═════════════════════════════════════════════════════════════════════════╗
+║ Looks like Playwright Test or Playwright was just installed or updated. ║
+║ Please run the following command to download new browsers:              ║
+║                                                                         ║
+║     npx playwright install                                              ║
+║                                                                         ║
+║ <3 Playwright Team                                                      ║
+╚═════════════════════════════════════════════════════════════════════════╝
+2026-03-02T09:44:30.882Z | cards_found=38 | loaded=38/38 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-02T09:45:44.836Z | raw=38 | new=38 | enriched=38 | geocode_hits=39 | geocode_new=26 | geocode_failed=8 | osrm_success=30 | osrm_failed=0 | errors=0
+2026-03-02T09:47:57.477Z | format_rows=38 | openai_calls=4 | errors=0 | output=formatted_rows_latest.json
+2026-03-02T10:57:45.158Z | cards_found=55 | loaded=55/55 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-02T11:04:05.949Z | raw=55 | new=55 | enriched=55 | geocode_hits=81 | geocode_new=13 | geocode_failed=13 | osrm_success=42 | osrm_failed=0 | errors=0
+2026-03-02T11:07:48.418Z | format_rows=55 | openai_calls=6 | errors=0 | output=formatted_rows_latest.json
+2026-03-02T11:07:50.473Z | pipeline=ok | raw=raw_cards_latest.json | new=55 | formatted=55 | appended=55 | archived=55 | errors=0
+2026-03-03T06:09:32.418Z | cards_found=70 | loaded=70/70 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-03T06:17:00.964Z | pipeline=skip | reason=pipeline_lock_active
+2026-03-03T06:17:46.076Z | cards_found=70 | loaded=70/70 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-03T06:18:13.312Z | raw=70 | new=69 | enriched=69 | geocode_hits=74 | geocode_new=41 | geocode_failed=18 | osrm_success=51 | osrm_failed=0 | errors=0
+2026-03-03T06:19:48.972Z | pipeline=skip | reason=pipeline_lock_active
+2026-03-03T06:20:30.748Z | cards_found=70 | loaded=70/70 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-03T06:21:42.386Z | raw=70 | new=69 | enriched=69 | geocode_hits=115 | geocode_new=0 | geocode_failed=18 | osrm_success=51 | osrm_failed=0 | errors=0
+2026-03-03T06:23:02.239Z | format_rows=48 | openai_calls=7 | errors=0 | output=formatted_rows_latest.json
+2026-03-03T06:23:06.517Z | pipeline=ok | raw=raw_cards_latest.json | new=69 | formatted=48 | appended=48 | archived=54 | errors=0
+2026-03-03T06:25:49.120Z | format_rows=68 | openai_calls=7 | errors=0 | output=formatted_rows_latest.json
+2026-03-03T06:25:51.422Z | pipeline=ok | raw=raw_cards_latest.json | new=69 | formatted=68 | appended=20 | archived=0 | errors=0
+2026-03-03T06:33:31.546Z | cards_found=69 | loaded=69/69 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-03T06:33:34.372Z | raw=69 | new=1 | enriched=1 | geocode_hits=2 | geocode_new=0 | geocode_failed=0 | osrm_success=1 | osrm_failed=0 | errors=0
+2026-03-03T06:33:38.320Z | format_rows=1 | openai_calls=1 | errors=0 | output=formatted_rows_latest.json
+2026-03-03T06:33:42.289Z | pipeline=ok | raw=raw_cards_latest.json | new=1 | formatted=1 | appended=1 | archived=0 | errors=0
+2026-03-03T06:54:23.206Z | cards_found=72 | loaded=72/72 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-03T06:54:31.113Z | raw=72 | new=3 | enriched=3 | geocode_hits=2 | geocode_new=3 | geocode_failed=1 | osrm_success=2 | osrm_failed=0 | errors=0
+2026-03-03T06:54:41.371Z | format_rows=3 | openai_calls=1 | errors=0 | output=formatted_rows_latest.json
+2026-03-03T06:54:43.937Z | pipeline=ok | raw=raw_cards_latest.json | new=3 | formatted=3 | appended=3 | archived=1 | errors=0
+2026-03-03T22:50:49.875Z | cards_found=69 | loaded=69/69 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-03T22:54:16.503Z | raw=69 | new=67 | enriched=67 | geocode_hits=74 | geocode_new=48 | geocode_failed=11 | osrm_success=56 | osrm_failed=0 | errors=0
+2026-03-03T22:57:48.722Z | format_rows=60 | openai_calls=7 | errors=0 | output=formatted_rows_latest.json
+2026-03-03T22:57:52.127Z | pipeline=ok | raw=raw_cards_latest.json | new=67 | formatted=60 | appended=60 | archived=71 | errors=0
+2026-03-04T13:19:32.787Z | cards_found=90 | loaded=90/90 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-04T13:22:28.673Z | raw=90 | new=88 | enriched=88 | geocode_hits=94 | geocode_new=56 | geocode_failed=25 | osrm_success=63 | osrm_failed=0 | errors=0
+2026-03-04T13:27:10.618Z | format_rows=88 | openai_calls=9 | errors=0 | output=formatted_rows_latest.json
+2026-03-04T14:10:05.054Z | cards_found=84 | loaded=84/84 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-04T14:11:47.093Z | raw=84 | new=82 | enriched=82 | geocode_hits=132 | geocode_new=6 | geocode_failed=25 | osrm_success=57 | osrm_failed=0 | errors=0
+2026-03-04T14:16:06.875Z | format_rows=81 | openai_calls=9 | errors=0 | output=formatted_rows_latest.json
+2026-03-04T14:38:00.041Z | cards_found=81 | loaded=81/81 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-04T14:39:55.100Z | raw=81 | new=79 | enriched=79 | geocode_hits=127 | geocode_new=4 | geocode_failed=26 | osrm_success=53 | osrm_failed=0 | errors=0
+2026-03-04T14:44:14.153Z | format_rows=69 | openai_calls=8 | errors=0 | output=formatted_rows_latest.json
+2026-03-04T14:44:30.060Z | pipeline=ok | raw=raw_cards_latest.json | new=79 | formatted=69 | appended=69 | archived=1 | errors=0
+2026-03-06T14:16:32.385Z | cards_found=0 | loaded=n/a | raw=none | errors=page.waitForSelector: Timeout 45000ms exceeded.
+Call log:
+[2m  - waiting for locator('div.collection.primary > div.clickable') to be visible[22m
+
+2026-03-06T14:23:45.084Z | cards_found=0 | loaded=n/a | raw=none | errors=page.waitForSelector: Timeout 45000ms exceeded.
+Call log:
+[2m  - waiting for locator('div.collection.primary > div.clickable') to be visible[22m
+
+2026-03-06T14:24:56.965Z | cards_found=0 | loaded=n/a | raw=none | errors=page.waitForSelector: Timeout 45000ms exceeded.
+Call log:
+[2m  - waiting for locator('div.collection.primary > div.clickable') to be visible[22m
+
+2026-03-06T14:26:30.234Z | cards_found=0 | loaded=n/a | raw=none | errors=page.waitForSelector: Timeout 45000ms exceeded.
+Call log:
+[2m  - waiting for locator('div.collection.primary > div.clickable') to be visible[22m
+
+2026-03-06T14:32:14.571Z | cards_found=119 | loaded=119/119 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-06T14:35:35.654Z | raw=119 | new=119 | enriched=119 | geocode_hits=127 | geocode_new=71 | geocode_failed=37 | osrm_success=82 | osrm_failed=0 | errors=0
+2026-03-06T14:42:25.265Z | format_rows=118 | openai_calls=12 | errors=0 | output=formatted_rows_latest.json
+2026-03-31T06:36:58.328Z | cards_found=0 | loaded=n/a | raw=none | errors=page.waitForSelector: Timeout 45000ms exceeded.
+Call log:
+[2m  - waiting for locator('div.collection.primary > div.clickable') to be visible[22m
+
+2026-03-31T08:03:07.727Z | pipeline=skip | reason=pipeline_lock_active
+2026-03-31T08:03:24.358Z | pipeline=skip | reason=pipeline_lock_active
+2026-03-31T08:04:39.926Z | cards_found=44 | loaded=44/44 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-31T08:05:28.121Z | raw=44 | new=44 | enriched=44 | geocode_hits=45 | geocode_new=26 | geocode_failed=16 | osrm_success=28 | osrm_failed=0 | errors=0
+2026-03-31T08:08:11.055Z | format_rows=40 | openai_calls=5 | errors=0 | output=formatted_rows_latest.json
+2026-03-31T10:33:46.181Z | cards_found=78 | loaded=78/78 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-03-31T10:35:05.193Z | raw=78 | new=78 | enriched=78 | geocode_hits=99 | geocode_new=25 | geocode_failed=32 | osrm_success=46 | osrm_failed=0 | errors=0
+2026-03-31T10:39:18.860Z | format_rows=67 | openai_calls=8 | errors=0 | output=formatted_rows_latest.json
+2026-03-31T10:39:29.601Z | pipeline=ok | raw=raw_cards_latest.json | new=78 | formatted=67 | appended=67 | archived=36 | errors=0
+2026-04-01T06:54:34.379Z | cards_found=0 | loaded=n/a | raw=none | errors=page.waitForSelector: Timeout 45000ms exceeded.
+Call log:
+[2m  - waiting for locator('div.collection.primary > div.clickable') to be visible[22m
+
+2026-04-01T06:55:12.950Z | cards_found=41 | loaded=41/41 | raw=C:\Users\Online Laptop\Downloads\Ride_Managemenr_cli\output\raw_cards_latest.json | errors=0
+2026-04-01T06:55:59.222Z | raw=41 | new=41 | enriched=41 | geocode_hits=43 | geocode_new=24 | geocode_failed=14 | osrm_success=27 | osrm_failed=0 | errors=0
+2026-04-01T06:58:14.657Z | format_rows=30 | openai_calls=5 | errors=0 | output=formatted_rows_latest.json
+2026-04-01T06:58:28.116Z | pipeline=ok | raw=raw_cards_latest.json | new=41 | formatted=30 | appended=30 | archived=65 | errors=0
+2026-04-01T15:10:54.932Z | cards_found=0 | loaded=n/a | raw=none | errors=page.waitForSelector: Timeout 45000ms exceeded.
+Call log:
+[2m  - waiting for locator('div.collection.primary > div.clickable') to be visible[22m
+

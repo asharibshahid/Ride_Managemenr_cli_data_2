@@ -1,0 +1,20 @@
+{
+  "started_at_utc": "2026-04-01T15:10:03.652Z",
+  "finished_at_utc": "2026-04-01T15:10:54.954Z",
+  "duration_seconds": 51.302,
+  "scraped_total": 0,
+  "scrape_duplicates": 0,
+  "scraped_loaded_x_of_y": null,
+  "new_unseen": 0,
+  "geocode_new": 0,
+  "geocode_cached": 0,
+  "geocode_failed": 0,
+  "osrm_success": 0,
+  "osrm_failed": 0,
+  "openai_rows_formatted": 0,
+  "master_appended_rows": 0,
+  "master_skipped_existing": 0,
+  "archived_rows": 0,
+  "status": "fail",
+  "error_message": "SCRAPE_FAILED:1"
+}

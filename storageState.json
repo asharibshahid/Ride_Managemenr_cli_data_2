@@ -1,0 +1,84 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.2.1122296714.1772807438",
+      "domain": ".ots-system.net",
+      "path": "/",
+      "expires": 1807367437.888154,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.943313840.1772807438",
+      "domain": ".ots-system.net",
+      "path": "/",
+      "expires": 1772893837,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat",
+      "value": "1",
+      "domain": ".ots-system.net",
+      "path": "/",
+      "expires": 1772807497,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "termsAcceptances",
+      "value": "{\"$2a$04$efE8x26SXtGgkZehUfbrTOhTrm9nvCFGqRNd1zDG3Wt3Ck2RvUqAa\":true}",
+      "domain": "suppliers.ots-system.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "lastLogin",
+      "value": "2026-03-06 19:30:50",
+      "domain": "suppliers.ots-system.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "_ga_MZL76KMVC2",
+      "value": "GS2.2.s1772807444$o1$g0$t1772807451$j53$l0$h0",
+      "domain": ".ots-system.net",
+      "path": "/",
+      "expires": 1807367451.546993,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://suppliers.ots-system.net",
+      "localStorage": [
+        {
+          "name": "cYPVyWPRPyuRhVZDJidvW",
+          "value": "{\"entity\":{\"identifier\":24562,\"username\":\"A Class Executives LTD\"},\"user\":{\"identifier\":9943,\"isPrimary\":false},\"token\":\"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImIyZGMxMzdkN2JmNjdhNGFjYTU3ZjE0YTcwMzgwNjEyMjBjM2VhYTYxMmNjNThiZGExYmQ0NWJhM2FlMjJiN2JhMWJiYmE5NzMxZTEzMWQ3In0.eyJhdWQiOiIyIiwianRpIjoiYjJkYzEzN2Q3YmY2N2E0YWNhNTdmMTRhNzAzODA2MTIyMGMzZWFhNjEyY2M1OGJkYTFiZDQ1YmEzYWUyMmI3YmExYmJiYTk3MzFlMTMxZDciLCJpYXQiOjE3NzI4MDc0NDgsIm5iZiI6MTc3MjgwNzQ0OCwiZXhwIjoxNzc0MTAzNDQ4LCJzdWIiOiI5OTQzIiwic2NvcGVzIjpbIioiXX0.fKIp_P7UhIHMjmjXSvYA7lSCcIgYZ61wo9qYPl3nfYDze2b7LOr_Z6NpmHVCY20SxI0WGzot0YWL_zR-mTvMzP5TrGulS4_cU2MTW1eg0Gwe-Atvi7A9RZAXlnk2XwJMhUFzoAP1-lujoKdH07A8FxP-p4NnDL0YRTI45fBnwM2PFna2WIDdRUyqKa1mEtHhXzV8_7I3ZTyo0WkidMCijdEGv8Z4xVhcY74QlsyyCGA_8IbsLMFUQqCPpc-FFVnPSgxiASzVOn0j8AfovUUMx-H0jrlAbhHXfh98BS3mWJUe7kpEALhbLBZmJltPPs0n0DAQD12uFyW67ip59O43oy3HnjtRWZQbga3Ka6v8UYG7pG6k5Og_z_00VNtbmZO8rdZXcdoka7pKxKIclzMcMlg7Tqzw7oRKoOtjzCA8pLV5AwTAP7kqw72LEC4aPn-ZKoYzkeABQYqt4L6VCexEsoDmHYqc2BADPvJRA-SFxDysjdolGQyJ-CDJQunax4j-K1KHC8j7AzCoOOvn8NHdExwEhLE_u2F6hYGTvS699RmKElH8nhir_1-8GuF-irmIP1B1pfuaH3XX3pnrnmvA6m3XO0J5rZfblUifDp5q8t5dSkEico2k3Q7JhRFsz7Mq28ZfKjkojgtY0_A_j2WTaJQBIkEMtJ-OGY7AfoVaCeM\"}"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::a",
+          "value": "YWFnbDQwdTdwNzVh"
+        }
+      ]
+    }
+  ]
+}
